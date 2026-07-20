@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#101214" />
+    <meta name="description" content="博世应用型人才培养中心全景浏览" />
+    <title>博世应用型人才培养中心</title>
+    <script type="module" crossorigin src="/bosch-showroom-vr/app.js"></script>
+    <link rel="stylesheet" crossorigin href="/bosch-showroom-vr/app.css">
+  </head>
+  <body>
+    <main id="app" aria-label="博世应用型人才培养中心全景">
+      <div id="scene" aria-label="可旋转观看的 360 度全景"></div>
+
+      <header class="topbar">
+        <div class="brand-block">
+          <div class="brand-title">博世应用型人才培养中心</div>
+        </div>
+      </header>
+
+      <div class="right-rail" aria-label="全景工具">
+        <button id="fullscreen" class="rail-button" type="button" aria-label="全屏" data-tip="全屏"><i data-lucide="maximize"></i><span>全屏</span></button>
+        <button id="music" class="rail-button" type="button" aria-label="音乐" data-tip="音乐"><i data-lucide="volume-2"></i><span>音乐</span></button>
+        <button id="vr-mode" class="rail-button" type="button" aria-label="全景模式" data-tip="全景"><i data-lucide="glasses"></i><span>全景</span></button>
+      </div>
+
+      <div class="left-rail" aria-label="场景导航">
+        <button id="scene-toggle" class="rail-button" type="button" aria-expanded="false" aria-controls="scene-drawer"><i data-lucide="images"></i><span>场景</span></button>
+        <button id="home" class="rail-button" type="button" aria-label="主页"><i data-lucide="house"></i><span>主页</span></button>
+      </div>
+
+      <button id="share" class="share-button" type="button" aria-label="分享"><i data-lucide="share-2"></i><span>分享</span></button>
+
+      <section id="scene-drawer" class="scene-drawer" aria-label="场景列表" aria-hidden="true">
+        <div class="drawer-head"><strong>场景</strong><button id="close-drawer" class="close-button" type="button" aria-label="关闭"><i data-lucide="x"></i></button></div>
+        <div id="scene-list" class="scene-list"></div>
+      </section>
+
+      <div id="loading" class="loading" role="status"><span class="loading-mark" aria-hidden="true"></span><span>加载全景中...</span></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    </main>
+  </body>
+</html>
